@@ -1,0 +1,12 @@
+riscv64-unknown-elf-gcc (14.2.0+19) 14.2.0
+GNU objcopy (2.44-3+7+b1) 2.44
+Flags: -march=rv32i -mabi=ilp32 -Os -ffreestanding -fno-builtin -nostdlib -nostartfiles -Wl,--no-relax
+91ba8266d0280d6f52601a6c49f9ffaaf4288522cc0584a218faad6b4c4fbbff  build/hello.elf
+6cc2dc0189c96158d94f557a94782429520a7763257b01557e6cc3927d2a8500  build/hello.bin
+875c08bed10f03f8511e0e246fc0d5bc5a6c3c912e613aedae377da262f8cbb3  build/hello.hex
+ 4900 build/hello.elf
+  252 build/hello.bin
+ 9216 build/hello.hex
+14368 total
+
+Publication note: local test-directory prefixes in the negative-check traceback were replaced with relative paths; trailing whitespace in readelf output was removed. Results and diagnostics are otherwise unchanged.

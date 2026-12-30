@@ -21,6 +21,7 @@ IP, commercial readiness, or silicon performance.
 | Fault handling | Misaligned load halts without bus side effect; mapped/unmapped diagnostic |
 | Direct peripheral bench | Timer reset, masks, wrap, compare, W1C; UART frame timing |
 | RTL/model differential | 52 programs, 6,423 cycles, 2,808 matched final state values |
+| Freestanding C SDK | GCC 14.2.0, RV32I/ILP32; 252-byte binary; 901 cycles; 1,067 RTL/model values including all 4 KiB SRAM and 5 UART bytes |
 | Waveform | [Native VCD](evidence/demo.vcd) · [rendered actual trace](evidence/demo_waveform.svg) |
 
 See [actual RTL logs](evidence/rtl_tests.txt), [differential log](evidence/differential.txt),
@@ -42,12 +43,25 @@ make verify        # tests + RTL + differential, any failure exits nonzero
 make waveform      # build/demo.vcd
 ```
 
-Optional C firmware starter: with an installed bare-metal RV32 GCC/objcopy toolchain,
-`make c-demo CROSS=riscv32-unknown-elf-` generates `build/hello.hex`. Use that image
-by overriding the SoC ROM_INIT parameter in a separate bench/top. This optional
-cross-compiled path has not been executed in the recorded environment. The generated
-default firmware is toolchain-independent and fully exercised by the native bench.
-C starter avoids initialized data, BSS and read-only data objects because instruction ROM is not data-mapped; linker assertions enforce that limitation.
+Optional C SDK verification, separate from the dependency-free default path:
+
+```sh
+# Use an installed bare-metal GCC/binutils toolchain supporting RV32I.
+make c-demo CROSS=riscv64-unknown-elf-    # ELF, binary and build/hello.hex
+make c-verify CROSS=riscv64-unknown-elf-  # compile + actual RTL + full-state checker
+```
+
+Verified with GCC 14.2.0 and binutils 2.44 using `-march=rv32i -mabi=ilp32`.
+The compiler-generated hello.c image (252-byte binary) runs in native Icarus and
+the independent model: 901 cycles, EBREAK, UART "NILE\n", GPIO `0x11223344`, signature
+`0x4e494c45`, restored stack pointer, timer stopped/cleared, no bus fault.
+The checker compares all 32 registers, all 1,024 SRAM words, six processor/SoC
+state values, and five decoded UART bytes. See [C SDK evidence](evidence/c_sdk.json),
+[compile/run log](evidence/c_sdk_verify.txt), and [compiled disassembly](evidence/c_sdk_disassembly.txt).
+The optional cross-compiled path is not required for `make verify`; the default
+ROM is still generated without a cross compiler.
+C starter avoids initialized data, BSS and read-only data objects because instruction
+ROM is not data-mapped; linker assertions enforce that limitation.
 
 ## Memory map
 
@@ -72,9 +86,9 @@ firmware/sdk/             Validated machine-code emitter, C MMIO header, linker/
 firmware/examples/        Deterministic firmware and optional hello.c
 firmware/images/          Checked-in generated ROM images
 model/soc.py              Independent RV32I-subset execution/MMIO model
-tb/                       Integrated, peripheral and differential SV testbenches
+tb/                       Integrated, peripheral, differential and C SDK SV testbenches
 tests/                    Independent model and tool regression tests
-tools/                    Binary-to-ROM and real RTL differential runner
+tools/                    Binary-to-ROM, RTL differential and C SDK checker
 fpga/                     Generic FPGA top, clock/pin template, Vivado synthesis starter
 docs/                     Architecture diagram, memory map and verification scope
 evidence/                 Native logs, VCD, model/differential results

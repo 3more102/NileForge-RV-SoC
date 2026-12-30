@@ -18,13 +18,13 @@
     },
     {
       "path": "Makefile",
-      "bytes": 1293,
-      "sha256": "9a1e18b573a18420eba961f653474248ed5de23c2883398a393dbc4d458ec836"
+      "bytes": 1442,
+      "sha256": "960fff94e35bb3e1d6712d11f9363ef700eeb7c3c77bdb3e36241baf101e6184"
     },
     {
       "path": "README.md",
-      "bytes": 5806,
-      "sha256": "39f8b22b05a9fb02f4bba3592db277febdacaab6bfc1e4540daf3ad67d022830"
+      "bytes": 6583,
+      "sha256": "475db9a717c3c238db978f4fb7e5d478c52cfe01d3c6d85e172d24c7c538ec8d"
     },
     {
       "path": "docs/architecture.svg",
@@ -38,8 +38,53 @@
     },
     {
       "path": "docs/verification.md",
-      "bytes": 1997,
-      "sha256": "9fb4e2f3f58b9ea543ed48f668820f31500f43fe5fb2963bd13eace5f5632404"
+      "bytes": 2984,
+      "sha256": "a198b2ba943bb1d8871902c8ee48272671b2815d791a411f84963eb3caeb34ca"
+    },
+    {
+      "path": "evidence/c_sdk.json",
+      "bytes": 323,
+      "sha256": "f0d3183e25d8145b28d98097f4788563bc1660f2e06268419820f77bee730651"
+    },
+    {
+      "path": "evidence/c_sdk.vcd",
+      "bytes": 46956,
+      "sha256": "e6a0e238fd116a8a8203716ca1acaca9be2b9fd6f952b00e076f03bcf9ff7357"
+    },
+    {
+      "path": "evidence/c_sdk_checker_negative.txt",
+      "bytes": 606,
+      "sha256": "201b17cda891daf876996ff1c7d529f58b4511c2a9413ed8b0fdb70199b204ce"
+    },
+    {
+      "path": "evidence/c_sdk_disassembly.txt",
+      "bytes": 2951,
+      "sha256": "01c25be1f43803e83742b79ad0c34360c5ab8b40fc933d5aebc993baa68413e9"
+    },
+    {
+      "path": "evidence/c_sdk_elf.txt",
+      "bytes": 1521,
+      "sha256": "1d8399efdb8f8ffe9bb8a2e2fe1d92868f6f10528a898c218c4adc542d723cc2"
+    },
+    {
+      "path": "evidence/c_sdk_native.log",
+      "bytes": 18095,
+      "sha256": "16fd9887caffb585f1253d92b02f2e193bfd59a70bacd9cb6651071c4b975c2a"
+    },
+    {
+      "path": "evidence/c_sdk_rom.hex",
+      "bytes": 9216,
+      "sha256": "875c08bed10f03f8511e0e246fc0d5bc5a6c3c912e613aedae377da262f8cbb3"
+    },
+    {
+      "path": "evidence/c_sdk_toolchain.txt",
+      "bytes": 717,
+      "sha256": "4e35d23eb3909242c41cbebf4c2e2522380f4a7d5bb4fe063911c1be9ca3973b"
+    },
+    {
+      "path": "evidence/c_sdk_verify.txt",
+      "bytes": 1820,
+      "sha256": "5c8dde80b544d96de00d40ac0daf9cb3c6d6b25d40a8a257c046ed379edf3dff"
     },
     {
       "path": "evidence/demo.vcd",
@@ -177,6 +222,11 @@
       "sha256": "41cc45be9e3d869e572aa5336d2c577f5f63e8374341d284ba97d9f41acb1ccc"
     },
     {
+      "path": "tb/tb_c_sdk.sv",
+      "bytes": 2543,
+      "sha256": "883aabc3d5110d80aae8577b3471e6195dd2a48e30b5cd1486f6378a5677840d"
+    },
+    {
       "path": "tb/tb_differential.sv",
       "bytes": 1129,
       "sha256": "068818811b1780193c69032bd5ae87d0b8f0f4766d41e64a72216968e615d594"
@@ -200,6 +250,11 @@
       "path": "tools/bin_to_hex.py",
       "bytes": 575,
       "sha256": "bd6f94840730b4c2b9b6d64950e5cd5b48f2df4b229a8748661b6220b67fffb6"
+    },
+    {
+      "path": "tools/check_c_sdk.py",
+      "bytes": 2882,
+      "sha256": "3aae9b3e2997e029b64347186a82c751e5820c77bdb6890475407975077918dc"
     },
     {
       "path": "tools/differential.py",

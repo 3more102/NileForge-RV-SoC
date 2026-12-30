@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "tools/check_c_sdk.py", line 48, in <module>
+    a=p.parse_args();check(a.vvp,a.exe,a.rom,a.log,a.json)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "tools/check_c_sdk.py", line 34, in check
+    require(state==expected,f"state mismatch: RTL={state}, model={expected}")
+  File "tools/check_c_sdk.py", line 11, in require
+    if not condition:raise AssertionError(message)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: state mismatch: RTL=[12, 901, 1, 287454020, 1313426501, 0], model=[16, 902, 1, 287454020, 1313426501, 0]

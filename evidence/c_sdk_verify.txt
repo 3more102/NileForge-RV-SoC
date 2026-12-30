@@ -1,0 +1,16 @@
+mkdir -p build
+riscv64-unknown-elf-gcc -march=rv32i -mabi=ilp32 -Os -ffreestanding -fno-builtin -nostdlib -nostartfiles -Wl,--no-relax -T firmware/sdk/link.ld -I firmware/sdk firmware/sdk/start.S firmware/examples/hello.c -o build/hello.elf
+riscv64-unknown-elf-objcopy -O binary build/hello.elf build/hello.bin
+python3 tools/bin_to_hex.py build/hello.bin build/hello.hex
+iverilog -g2012 -s tb_c_sdk -o build/tb_c_sdk.vvp rtl/core/rv32_core.sv rtl/peripherals/nf_timer.sv rtl/peripherals/nf_uart_tx.sv rtl/nileforge_soc.sv tb/tb_c_sdk.sv
+rtl/peripherals/nf_timer.sv:19: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/core/rv32_core.sv:51: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/core/rv32_core.sv:51: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/core/rv32_core.sv:51: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/core/rv32_core.sv:51: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/core/rv32_core.sv:51: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/core/rv32_core.sv:51: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/core/rv32_core.sv:51: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/core/rv32_core.sv:51: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+python3 tools/check_c_sdk.py --vvp "vvp"
+PASS compiled C SDK: 901 cycles, 1067 RTL/model values, full SRAM and UART

@@ -1,0 +1,16 @@
+{
+  "state": {
+    "pc": 12,
+    "cycles": 901,
+    "halt_reason": 1,
+    "gpio": 287454020,
+    "signature": 1313426501,
+    "bus_fault": false,
+    "uart": "NILE\n"
+  },
+  "compared_values": 1067,
+  "sram_bytes": 4096,
+  "stack_pointer": 536875008,
+  "serial_bytes": 5,
+  "verified": "native RTL and independent model"
+}
