@@ -1,0 +1,9 @@
+{
+  "pc": 316,
+  "cycles": 904,
+  "halt_reason": 1,
+  "gpio": 287454020,
+  "signature": 1313426501,
+  "bus_fault": false,
+  "uart": "NILE\n"
+}

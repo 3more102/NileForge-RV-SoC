@@ -1,0 +1,24 @@
+python3 firmware/examples/build_images.py
+python3 -m unittest discover -s tests -v
+test_bounds (test_soc.ArchitectureTests.test_bounds) ... ok
+test_branch_matrix (test_soc.ArchitectureTests.test_branch_matrix) ... ok
+test_halt_reason_and_no_commit (test_soc.ArchitectureTests.test_halt_reason_and_no_commit) ... ok
+test_immediate_alu_random (test_soc.ArchitectureTests.test_immediate_alu_random) ... ok
+test_jump_and_link (test_soc.ArchitectureTests.test_jump_and_link) ... ok
+test_memory_random_byte_halfword_word (test_soc.ArchitectureTests.test_memory_random_byte_halfword_word) ... ok
+test_register_alu_random (test_soc.ArchitectureTests.test_register_alu_random) ... ok
+test_demo (test_soc.FirmwareTests.test_demo) ... ok
+test_deterministic_rom (test_soc.FirmwareTests.test_deterministic_rom) ... ok
+test_fault (test_soc.FirmwareTests.test_fault) ... ok
+test_byte_strobes_and_no_alias (test_soc.PeripheralTests.test_byte_strobes_and_no_alias) ... ok
+test_gpio_synchronization (test_soc.PeripheralTests.test_gpio_synchronization) ... ok
+test_timer_wrap_and_sticky (test_soc.PeripheralTests.test_timer_wrap_and_sticky) ... ok
+test_uart_busy_write (test_soc.PeripheralTests.test_uart_busy_write) ... ok
+test_converter (test_soc.ToolTests.test_converter) ... ok
+test_encoder_validation (test_soc.ToolTests.test_encoder_validation) ... ok
+test_hex_reject (test_soc.ToolTests.test_hex_reject) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.036s
+
+OK

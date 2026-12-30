@@ -1,0 +1,10 @@
+Verification platform: Linux, Python 3.12, Icarus Verilog 12.0 stable.
+Icarus dependency: official Debian trixie amd64 iverilog 12.0-2+b1 package.
+Verified package SHA-256:
+febe027d2d3f5a7e570844d55758339ab5490acc09f404f214a8719d89d07056
+The native simulator was locally extracted and run through wrappers exposing its
+bundled code generator and simulation modules. No binary shipped with NileForge.
+Instructions for standard installations: apt-get install iverilog.
+Inherited MIT OpenRV-Cores source commit: 766dbab6fb59599f725757c5c4a830aa73f5c81a
+Unmodified rv32_core.sv SHA-256:
+8d7387e40a32e777e4de9f3a7d5c924c73f60d0974285de81913b7f63c5b271a

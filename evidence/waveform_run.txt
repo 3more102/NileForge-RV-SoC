@@ -1,0 +1,35 @@
+python3 firmware/examples/build_images.py
+mkdir -p build
+iverilog -g2012 -s tb_soc -o build/tb_soc.vvp rtl/core/rv32_core.sv rtl/peripherals/nf_timer.sv rtl/peripherals/nf_uart_tx.sv rtl/nileforge_soc.sv tb/tb_soc.sv
+rtl/peripherals/nf_timer.sv:19: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/core/rv32_core.sv:51: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/core/rv32_core.sv:51: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/core/rv32_core.sv:51: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/core/rv32_core.sv:51: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/core/rv32_core.sv:51: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/core/rv32_core.sv:51: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/core/rv32_core.sv:51: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/core/rv32_core.sv:51: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/peripherals/nf_timer.sv:19: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/core/rv32_core.sv:51: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/core/rv32_core.sv:51: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/core/rv32_core.sv:51: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/core/rv32_core.sv:51: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/core/rv32_core.sv:51: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/core/rv32_core.sv:51: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/core/rv32_core.sv:51: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/core/rv32_core.sv:51: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+vvp build/tb_soc.vvp
+PASS demo: cycles=904 reason=1 signature=4e494c45 gpio=11223344 UART=NILE
+PASS alignment halt: reason=4, no bus side effect
+tb/tb_soc.sv:56: $finish called at 9066000 (1ps)
+iverilog -g2012 -s tb_peripherals -o build/tb_peripherals.vvp rtl/core/rv32_core.sv rtl/peripherals/nf_timer.sv rtl/peripherals/nf_uart_tx.sv rtl/nileforge_soc.sv tb/tb_peripherals.sv
+rtl/peripherals/nf_timer.sv:19: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+vvp build/tb_peripherals.vvp
+PASS timer reset, strobes, compare, W1C, wrap and UART frame timing
+tb/tb_peripherals.sv:39: $finish called at 440000 (1ps)
+vvp build/tb_soc.vvp +VCD
+VCD info: dumpfile build/demo.vcd opened for output.
+PASS demo: cycles=904 reason=1 signature=4e494c45 gpio=11223344 UART=NILE
+PASS alignment halt: reason=4, no bus side effect
+tb/tb_soc.sv:56: $finish called at 9066000 (1ps)

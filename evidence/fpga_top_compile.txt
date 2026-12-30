@@ -1,0 +1,10 @@
+rtl/peripherals/nf_timer.sv:19: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/core/rv32_core.sv:51: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/core/rv32_core.sv:51: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/core/rv32_core.sv:51: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/core/rv32_core.sv:51: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/core/rv32_core.sv:51: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/core/rv32_core.sv:51: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/core/rv32_core.sv:51: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/core/rv32_core.sv:51: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+Icarus top elaboration PASS (not FPGA synthesis)

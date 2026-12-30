@@ -1,0 +1,220 @@
+{
+  "project": "NileForge-RV SoC",
+  "files": [
+    {
+      "path": ".github/workflows/ci.yml",
+      "bytes": 236,
+      "sha256": "5dd65cddbf59ebb328ce91f0fa919244102097d35b0da9ef19c5c7b75066bab3"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 32,
+      "sha256": "cea8b6e1a68ce996639147f60aa908d75764aa1c375cae3db8eb769e2b4c1c2d"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1127,
+      "sha256": "ef60a03bd277dda595b6eb9d220e410513567e2c6447c5089ce869a1d4a0dc89"
+    },
+    {
+      "path": "Makefile",
+      "bytes": 1293,
+      "sha256": "9a1e18b573a18420eba961f653474248ed5de23c2883398a393dbc4d458ec836"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5806,
+      "sha256": "39f8b22b05a9fb02f4bba3592db277febdacaab6bfc1e4540daf3ad67d022830"
+    },
+    {
+      "path": "docs/architecture.svg",
+      "bytes": 3569,
+      "sha256": "49d6fa8a8136a68ce99dc1f158eacc0c8eb268fe4eff41d35bcda2b163a4a134"
+    },
+    {
+      "path": "docs/memory_map.md",
+      "bytes": 2522,
+      "sha256": "b16c6443f829cd7969f7daa37a3d88c0d1466a273734e1b0b2bc327f1660a198"
+    },
+    {
+      "path": "docs/verification.md",
+      "bytes": 1997,
+      "sha256": "9fb4e2f3f58b9ea543ed48f668820f31500f43fe5fb2963bd13eace5f5632404"
+    },
+    {
+      "path": "evidence/demo.vcd",
+      "bytes": 55333,
+      "sha256": "52dcbce7fb1f1aaa8906082d252bb61d4394c2a9f66b3440e8ea2df0d1e75eb7"
+    },
+    {
+      "path": "evidence/demo_model.json",
+      "bytes": 143,
+      "sha256": "38067c6e932f954c2a64b92f7c4f83f29e9c91042b0710a222ba5584ccfc9b1d"
+    },
+    {
+      "path": "evidence/demo_waveform.svg",
+      "bytes": 26302,
+      "sha256": "9ad7e97ececedc7926dd661c90ff4b2f74e03552d5c9a0761b7bcd719cce99e4"
+    },
+    {
+      "path": "evidence/differential.json",
+      "bytes": 11187,
+      "sha256": "41fb797e422bca0b5fa5ab74a23d523960fda1ee65c914a44ccdd0b3d4957b42"
+    },
+    {
+      "path": "evidence/differential.txt",
+      "bytes": 1231,
+      "sha256": "c5c3130fd260291c841a7467587aa89c2fbb452e3913891ead5ece4db4782d92"
+    },
+    {
+      "path": "evidence/fpga_top_compile.txt",
+      "bytes": 1216,
+      "sha256": "9cb1c74cec83c91848a37876ccfaa677b31d15eba8b294ba292a82fd7d5120e9"
+    },
+    {
+      "path": "evidence/model_tests.txt",
+      "bytes": 1498,
+      "sha256": "bd3677a7eaa5863ded0dc5f40a15668f4647dd0b0102acc3eb70d436637269aa"
+    },
+    {
+      "path": "evidence/rtl_tests.txt",
+      "bytes": 3217,
+      "sha256": "5b4313b1bafa21b3728afb80d7f7419240c358deb2e58ca36e3999815cdbe5f7"
+    },
+    {
+      "path": "evidence/toolchain.txt",
+      "bytes": 648,
+      "sha256": "52bd1435843904e6bb02209a7e528758beaf18500525ee12a79f201655e76549"
+    },
+    {
+      "path": "evidence/verify_all.txt",
+      "bytes": 5971,
+      "sha256": "712988ff82ad27ba9f69cb2f1097194e5d84e44625a8bcefc15c83803637e804"
+    },
+    {
+      "path": "evidence/waveform_run.txt",
+      "bytes": 3469,
+      "sha256": "d200bc67a06ce45aa39c009a29d342986fe31b2c9dae7e43c7614ad0fe8a1311"
+    },
+    {
+      "path": "firmware/examples/build_images.py",
+      "bytes": 2027,
+      "sha256": "c4683e20f3d113c11381f95a39d8391e6b8cc029aacf57da53f491cbf2fc3e27"
+    },
+    {
+      "path": "firmware/examples/hello.c",
+      "bytes": 264,
+      "sha256": "398346cc9a4843653541fa29054b47aa32f5384a76f526e8b846463e4acb01b8"
+    },
+    {
+      "path": "firmware/images/demo.hex",
+      "bytes": 9216,
+      "sha256": "8f517f0405ef41713d3e1078186d580c9cb9ebfa6e1238a968debe8ad0d52be9"
+    },
+    {
+      "path": "firmware/images/fault.hex",
+      "bytes": 9216,
+      "sha256": "34b87295b22db559247bf2f43e68d999fe92d9d92287c42dbbd32aefa705d746"
+    },
+    {
+      "path": "firmware/sdk/emitter.py",
+      "bytes": 1596,
+      "sha256": "910ffbda3cf3b1770799d01a7bfeaa144e485673bd1ee3ea96b5692565a66e85"
+    },
+    {
+      "path": "firmware/sdk/link.ld",
+      "bytes": 653,
+      "sha256": "d4f74855c401c5d20dfe73500822d14df280f33e2e4f2b0982995f58181504a1"
+    },
+    {
+      "path": "firmware/sdk/nileforge.h",
+      "bytes": 1060,
+      "sha256": "7d2afa4ac137195328368e565c305f15bf3bfa632bf6eb547c0285690a326661"
+    },
+    {
+      "path": "firmware/sdk/start.S",
+      "bytes": 191,
+      "sha256": "407f1b4f36ae7fd9b61561f4909f817822d77d7ca1322ccd93ef408c7c1e08af"
+    },
+    {
+      "path": "fpga/board_template.xdc",
+      "bytes": 450,
+      "sha256": "e848cac8218df39b0f7b99d0c8a8123e8b5c0bdc6bcc581a1027a3f3e2a3fb75"
+    },
+    {
+      "path": "fpga/nileforge_fpga_top.sv",
+      "bytes": 997,
+      "sha256": "0bd8d249b289c9b50219bfa543867f3e088031129657a2a6f6dfb3cabfb385f8"
+    },
+    {
+      "path": "fpga/synthesize.tcl",
+      "bytes": 651,
+      "sha256": "6d9005c7f8f87cb40eb989cd1a4d16cb7959923fac5c4c09b686b3d0f412f5d8"
+    },
+    {
+      "path": "model/soc.py",
+      "bytes": 6457,
+      "sha256": "16d58712765abfe3370704427455a409e5d547301648abcc087f3c1d72a8be9b"
+    },
+    {
+      "path": "rtl/core/rv32_core.sv",
+      "bytes": 9782,
+      "sha256": "8d7387e40a32e777e4de9f3a7d5c924c73f60d0974285de81913b7f63c5b271a"
+    },
+    {
+      "path": "rtl/nileforge_soc.sv",
+      "bytes": 3784,
+      "sha256": "59a28abba7edbb6240ee2c67ab1b2f3e84b53eb5a8a2629665877bfc3e048ffa"
+    },
+    {
+      "path": "rtl/peripherals/nf_timer.sv",
+      "bytes": 1524,
+      "sha256": "887a371122441c1c1e92d90e691c4223655be7b14df539c76157eddf8e20488d"
+    },
+    {
+      "path": "rtl/peripherals/nf_uart_tx.sv",
+      "bytes": 946,
+      "sha256": "41cc45be9e3d869e572aa5336d2c577f5f63e8374341d284ba97d9f41acb1ccc"
+    },
+    {
+      "path": "tb/tb_differential.sv",
+      "bytes": 1129,
+      "sha256": "068818811b1780193c69032bd5ae87d0b8f0f4766d41e64a72216968e615d594"
+    },
+    {
+      "path": "tb/tb_peripherals.sv",
+      "bytes": 1910,
+      "sha256": "54f24c5d2bddeab5243536a13eac1ab9fb0d06906634ef7a5b0a28a003b687cc"
+    },
+    {
+      "path": "tb/tb_soc.sv",
+      "bytes": 2862,
+      "sha256": "29dfdd1f50a0a52999bedde1800ae3a7502a7d2b9f1c74f1b389a4e02f8fc3c5"
+    },
+    {
+      "path": "tests/test_soc.py",
+      "bytes": 6694,
+      "sha256": "aabfb457bb8eedfffde05cb2701aadb4dd66f7e402b7c70fe6692022e7d6e22d"
+    },
+    {
+      "path": "tools/bin_to_hex.py",
+      "bytes": 575,
+      "sha256": "bd6f94840730b4c2b9b6d64950e5cd5b48f2df4b229a8748661b6220b67fffb6"
+    },
+    {
+      "path": "tools/differential.py",
+      "bytes": 3681,
+      "sha256": "c78ffc96d899cc588eb4a7c2b1ca58e7873488286ac62a8076e096e82377047f"
+    },
+    {
+      "path": "tools/package.py",
+      "bytes": 1765,
+      "sha256": "f4ee455178d1e05897e3053ee0923cc1bf7037fc4d25fb40b2f244d74aecec34"
+    },
+    {
+      "path": "tools/waveform_svg.py",
+      "bytes": 2401,
+      "sha256": "2ff0badaef53d21add4c9406a0b240f5866e1cf291f5684bcada904d32482034"
+    }
+  ]
+}
